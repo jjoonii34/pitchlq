@@ -23,6 +23,15 @@ npm run dev
 
 기본 주소는 `http://localhost:3000` 입니다.
 
+## Database
+
+Prisma schema는 `prisma/schema.prisma`에 있습니다. 기본 개발 DB는 SQLite입니다.
+
+```bash
+npm run prisma:generate
+npm run prisma:migrate -- --name init
+```
+
 ## API
 
 ### Health
